@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Copa Brasil Store 2026 | Início</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg navbar-dark nav-glass fixed-top">
+        <div class="container">
+          <a class="navbar-brand brand" href="index.html">
+            <span class="brand-ball"></span>
+            Copa Brasil Store 2026
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+              <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+              <li class="nav-item"><a class="nav-link" href="cadastro.html">Produtos</a></li>
+              <li class="nav-item"><a class="nav-link" href="carrinho.html">Carrinho</a></li>
+              <li class="nav-item"><a class="nav-link" href="menu1.html">Empresa</a></li>
+              <li class="nav-item"><a class="nav-link" href="menu2.html">Contato</a></li>
+              <li class="nav-item"><a class="nav-link" href="menu3.html">Dicas</a></li>
+            </ul>
+            <a class="btn btn-nav-cart ms-lg-3" href="carrinho.html">
+              <i class="bi bi-cart3"></i>
+              <span>Carrinho</span>
+              <span class="cart-count" data-cart-count>0</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <p class="eyebrow">Brasil na Copa do Mundo 2026</p>
+              <h1>Produtos oficiais de torcida com energia verde e amarela.</h1>
+              <p class="hero-text">Catálogo profissional para comprar camisas, chuteiras, acessórios e itens temáticos inspirados no Brasil, com carrinho salvo no navegador e pagamento via PayPal.</p>
+              <div class="hero-actions">
+                <a class="btn btn-brazil btn-lg" href="cadastro.html">
+                  <i class="bi bi-bag-check"></i>
+                  Ver catálogo
+                </a>
+                <a class="btn btn-outline-light btn-lg" href="menu3.html">
+                  <i class="bi bi-lightbulb"></i>
+                  Dicas de compra
+                </a>
+              </div>
+              <div class="hero-metrics">
+                <span><strong>14</strong> produtos</span>
+                <span><strong>4</strong> categorias</span>
+                <span><strong>100%</strong> responsivo</span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div id="carouselCopa" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="3200">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#carouselCopa" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Camisa do Brasil"></button>
+                  <button type="button" data-bs-target="#carouselCopa" data-bs-slide-to="1" aria-label="Chuteiras"></button>
+                  <button type="button" data-bs-target="#carouselCopa" data-bs-slide-to="2" aria-label="Acessórios de torcida"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="assets/img/blusa_brasil.jpg" class="d-block w-100" alt="Camisa oficial do Brasil Copa 2026" onerror="this.onerror=null;this.src='assets/img/fallback.svg';">
+                    <div class="carousel-caption">
+                      <span>Camisas</span>
+                      <strong>Vista o Brasil em 2026</strong>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/img/chuteira_tematica_brasil.jpg" class="d-block w-100" alt="Chuteira temática do Brasil" onerror="this.onerror=null;this.src='assets/img/fallback.svg';">
+                    <div class="carousel-caption">
+                      <span>Chuteiras</span>
+                      <strong>Performance para campo e society</strong>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="assets/img/brasil_cachecol.jpg" class="d-block w-100" alt="Cachecol do Brasil" onerror="this.onerror=null;this.src='assets/img/fallback.svg';">
+                    <div class="carousel-caption">
+                      <span>Acessórios</span>
+                      <strong>Arquibancada com identidade brasileira</strong>
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselCopa" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselCopa" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Próximo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-links-section">
+        <div class="container">
+          <div class="category-links">
+            <a href="camisas.html"><i class="bi bi-person-standing"></i><span>Camisas</span></a>
+            <a href="acessorios.html"><i class="bi bi-megaphone"></i><span>Acessórios</span></a>
+            <a href="chuteiras.html"><i class="bi bi-lightning-charge"></i><span>Chuteiras</span></a>
+            <a href="outros.html"><i class="bi bi-stars"></i><span>Outros</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Produtos em destaque</p>
+            <h2>Itens selecionados para torcer pelo Brasil.</h2>
+          </div>
+          <div id="produtosDestaque" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section class="band-section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="benefit-card">
+                <i class="bi bi-credit-card"></i>
+                <h3>PayPal Sandbox</h3>
+                <p>Pagamento pelo PayPal JavaScript SDK com total real do carrinho.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="benefit-card">
+                <i class="bi bi-phone"></i>
+                <h3>Responsivo</h3>
+                <p>Layout adaptado para computador, tablet e celular.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="benefit-card">
+                <i class="bi bi-database-check"></i>
+                <h3>LocalStorage</h3>
+                <p>O carrinho fica salvo mesmo quando a página é recarregada.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal fade" id="modalProduto" tabindex="-1" aria-labelledby="modalProdutoTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content modal-product-content">
+          <button type="button" class="btn-close btn-close-white modal-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+          <div id="conteudoModalProduto" class="modal-body"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; 2026 Copa Brasil Store. Todos os direitos reservados.</span>
+        <span>Projeto Final UC15 - Front-End</span>
+      </div>
+    </footer>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="toastCarrinho" class="toast toast-cart" role="status" aria-live="polite" aria-atomic="true">
+        <div class="toast-body">
+          <i class="bi bi-check-circle-fill"></i>
+          <span id="toastCarrinhoTexto">Produto adicionado ao carrinho.</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
